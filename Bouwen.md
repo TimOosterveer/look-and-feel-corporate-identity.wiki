@@ -2,7 +2,7 @@
 
 Omdat ik de keuze had gemaakt om een andere layout te hanteren volgens de huisstijl ben ik dit vervolgens gaan bouwen, het was goed om iets te gaan maken. Frisse start om iets moois te maken voor Vervoerregio Amsterdam.
 
-Ik heb me erg gefocust op custom properties en om dit vaak te gebruiken in mijn werk. Soms moet ik nog wel de goede namen vinden maar voor de variabelen. Ik gebruik nu ook in de root een breedte en border-radius, erg makkelijk om alles goed in een keer te stijlen.
+Ik heb me erg gefocust op custom properties en om dit vaak te gebruiken in mijn werk. Soms moet ik nog wel de goede namen vinden maar voor de variabelen. Ik gebruik nu ook in de root een breedte en border-radius, erg makkelijk om alles goed in een keer te stijlen en makkelijk later aan te passen.
 
 ```css
 :root {
@@ -17,3 +17,10 @@ Ik heb me erg gefocust op custom properties en om dit vaak te gebruiken in mijn 
   --width: 90%;
 }
 ``` 
+
+***
+
+
+
+
+
