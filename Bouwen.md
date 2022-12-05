@@ -18,6 +18,21 @@ Ik heb me erg gefocust op custom properties en om dit vaak te gebruiken in mijn 
 }
 ``` 
 
+## Form 
+
+De opdrachtgever wou graag een pagina waarop je feedback kon schrijven aan de ontwikkelaar. Door de workshop van Suus kon ik dit toepassen in mijn pagina.
+
+```html
+          <fieldset>
+            <legend>Vragen Ontwikkelaar</legend>
+            <label for="Firstname">Voornaam</label>
+            <input id="firstname" type="text" required />
+
+            <label for="lastname">Achternaam</label>
+            <input id="lastname" type="text" required />
+          </fieldset>
+```
+
 ***
 
 
