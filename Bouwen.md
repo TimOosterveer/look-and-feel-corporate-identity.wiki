@@ -22,6 +22,8 @@ Ik heb me erg gefocust op custom properties en om dit vaak te gebruiken in mijn 
 
 De opdrachtgever wou graag een pagina waarop je feedback kon schrijven aan de ontwikkelaar. Door de workshop van Suus kon ik dit toepassen in mijn pagina.
 
+Dit is de opbouw die gebruikt heb:
+
 ```html
           <fieldset>
             <legend>Vragen Ontwikkelaar</legend>
