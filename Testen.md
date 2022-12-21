@@ -9,6 +9,11 @@ Voor het testen heb ik meerdere devices gebruikt, kleine devices (ios, android),
 
 ***
 
+## Laptop windows
+
+<img width="80%" src="https://user-images.githubusercontent.com/62908209/208897806-745fda6a-f315-4670-9786-04c3e08cffe7.png">
+
+
 
 
 ## Iphone
